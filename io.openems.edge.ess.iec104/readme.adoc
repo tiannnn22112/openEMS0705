@@ -1,0 +1,7 @@
+= ESS IEC 104
+
+Implementation of an Energy Storage System (ESS) connected via IEC 60870-5-104.
+
+This component maps standard OpenEMS ESS channels (SOC, Active Power, etc.) to IEC 60870-5-104 Information Object Addresses (IOA).
+
+It requires an `IEC 104 Bridge` to handle the communication.

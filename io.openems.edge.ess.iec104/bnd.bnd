@@ -1,0 +1,15 @@
+Bundle-Name: OpenEMS Edge ESS IEC 104
+Bundle-Vendor: OpenEMS Association e.V.
+Bundle-License: https://opensource.org/licenses/EPL-2.0
+Bundle-Version: 1.0.0.${tstamp}
+
+-buildpath: \
+	${buildpath},\
+	io.openems.common,\
+	io.openems.edge.bridge.iec104,\
+	io.openems.edge.common,\
+	io.openems.edge.ess.api,\
+	org.openmuc.j60870;version=1.7.2
+
+-testpath: \
+	${testpath}
